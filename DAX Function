@@ -1,0 +1,22 @@
+Create a calculated column using Quantity and Unit Price. 
+
+Create a calculated column Discounted Price. 
+
+Create a measure Average Order Value (AOV) . 
+
+Using DAX, create a measure that calculates cumulative Year-to-Date (YTD) Sales based on the Order
+Date 
+
+Using DAX, create a measure to rank each product according to its Total Sales, with the highest-selling
+product ranked first. 
+
+Create a calculated column classifying orders as “High Value” if sales > 2000, else “Low Value”. 
+
+Create a measure to calculate total sales from the Online channel only. 
+
+Create a measure called "Date Difference" that calculates the number of days between the latest  Order
+Date and today's date using the DATEDIFF function.
+
+TotalPrice Quantity Unit Price
+DiscountedPrice
+Average Order Value (AOV)
